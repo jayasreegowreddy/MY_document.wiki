@@ -13,7 +13,9 @@ Some of the main organizational databases include the following:
 4. NoSQL
 5. Object-oriented.
 6. Graph.
+
 What are the components of a database?
+
 While the different types of databases vary in schema, data structure and data types most suited to them, they are all comprised of the same five basic components.
 
 1. Hardware. This is the physical device that database software runs on. Database hardware includes computers, servers and hard drives.
